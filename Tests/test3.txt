@@ -1,0 +1,6 @@
+wrong_format
+25:10 node1 10 0
+12:75 node1 10 0
+12:00 node1 -5 0
+12:00 node1 10 -1
+exit

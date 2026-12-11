@@ -1,0 +1,6 @@
+*.o
+*.obj
+*.a
+*.exe
+router
+router_archive.txt

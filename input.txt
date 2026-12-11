@@ -1,0 +1,5 @@
+12:00 router1 100 1
+12:05 router1 100 2
+12:15 router1 100 1
+bad_line
+exit
