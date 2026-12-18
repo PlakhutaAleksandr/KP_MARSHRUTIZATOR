@@ -18,14 +18,14 @@
 
 #define ARCHIVE_FILE_NAME "router_archive.txt"
 
-static int buffer_threshold(void);
-static int buffer_append_archive(const Event *pevent);
+int buffer_threshold(void);
+int buffer_append_archive(const Event *pevent);
 
 /*
  * Вычисляет минимальное число записей в буфере, при котором запускается архивация (96%).
  * возвращает порог заполнения буфера
  */
-static int buffer_threshold(void)
+int buffer_threshold(void)
 {
 	int threshold;
 
@@ -43,7 +43,7 @@ static int buffer_threshold(void)
  * pevent - указатель на архивируемое событие
  * возвращает 1 при успешной записи, 0 при ошибке открытия/записи файла
  */
-static int buffer_append_archive(const Event *pevent)
+int buffer_append_archive(const Event *pevent)
 {
 	FILE *pfile;
 
