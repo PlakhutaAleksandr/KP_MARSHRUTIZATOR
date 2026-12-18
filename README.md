@@ -77,11 +77,5 @@ exit
 12:15 router1 100 1
 ```
 
-## Сборка и запуск
-```bash
-gcc -std=c99 -Wall -Wextra main.c event.c buffer.c -o router.exe
-./router.exe
-```
-
 ## Тесты
 Подробное описание тестовых наборов приведено в файле `Tests/about_tests.txt` (`test1.txt` — `test3.txt`).
