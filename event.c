@@ -16,15 +16,15 @@
 #define EVENT_PARSE_FIELDS 5
 #define EVENT_FMT_MAX 64
 
-static int event_to_minutes(const Event *pevent);
-static int event_time_diff(const Event *pfirst, const Event *psecond);
+int event_to_minutes(const Event *pevent);
+int event_time_diff(const Event *pfirst, const Event *psecond);
 
 /*
  * Переводит время события в минуты от начала суток.
  * pevent - указатель на событие
  * возвращает количество минут в диапазоне [0; 1439]
  */
-static int event_to_minutes(const Event *pevent)
+int event_to_minutes(const Event *pevent)
 {
 	int total;
 
@@ -39,7 +39,7 @@ static int event_to_minutes(const Event *pevent)
  * psecond - указатель на второе событие
  * возвращает разницу во времени в минутах
  */
-static int event_time_diff(const Event *pfirst, const Event *psecond)
+int event_time_diff(const Event *pfirst, const Event *psecond)
 {
 	int first_min;
 	int second_min;
